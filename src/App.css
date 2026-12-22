@@ -1,0 +1,6 @@
+/* App-level layout tweaks that don't belong in index.css */
+
+/* Charts row spacing */
+.grid-2 {
+  margin-bottom: 0;
+}

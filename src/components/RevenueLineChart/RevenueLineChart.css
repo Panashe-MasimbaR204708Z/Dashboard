@@ -1,0 +1,21 @@
+.chart-card {
+  min-height: 320px;
+}
+
+.chart-tooltip {
+  background: var(--text);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  pointer-events: none;
+}
+.tooltip-label {
+  font-weight: 600;
+  margin-bottom: 2px;
+  opacity: .7;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.tooltip-value { font-weight: 700; }
